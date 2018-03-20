@@ -3,5 +3,5 @@ Wiki is under construction, and more pages will be added in some time. Pages wil
 
 ## Table of contents
 * [Motivation](Motivation)
-* [Treatment](Treatment Happiness)
+* [Treatment Happiness](Treatment)
 * [Revolts](Revolts)
