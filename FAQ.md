@@ -1,4 +1,4 @@
-## My prisoners are not working at all!
+## My prisoners are not working at all.
 There could be several reasons behind that.
 * You should ensure that prisoner is healthy, fed, and motivated enough.
 * To motivate prisoners you can simply put drafted colonists nearby prisoners. Remember that high number of prisoners can slow down motivation process or even stop it. You can speed up motivation process by putting more colonists in area.
