@@ -17,6 +17,8 @@ You're probably put some labor area on your workplaces, which forbids colonists 
 You should enable quarry job type in Prison Labor settings
 
 ## [B19] Something isn't working, and I get "System.NullReferenceException" error
-_Note: This do not apply to all errors, but most of them._ 
-In b19 there is a problem with loading when some of mods causes errors. I don't know why but in this version if some mod will throw an error **all** mods loaded after him will be affected. This will often result in System.NullReferenceException error, corrupted mechanics, and bugged settings window.
+_Note: This do not apply to all errors, but most of them._
+
+In b19 there is a problem with loading mods when some of them causes errors. I don't know why but in this version if some mod will throw an error, **all** mods loaded **after** faulty mod will be affected. This will often result in System.NullReferenceException error, corrupted mechanics, and bugged settings window.
+
 To fix that you should disable faulty mod, or move it to the bottom. You can also move Prison Labor to the top (I ensured that Prison labor mod do not mess with others mod, and yes you can do that).
