@@ -7,7 +7,7 @@ There could be several reasons behind that.
 * Check if prisoner can get to resources that are required to complete the job.
 * Check if prisoner have work enabled in work tab, and if he can do this kind of job.
 * Check if bill is set to "Prisoners only" or "Colony only" (later named "Everyone").
-* Check if prisoners do not have "Joy" or "Sleep" time when he should work. You can assign "Work" time for them so they will ignore some conditions and work despite them.
+* Check if prisoners do not have "Joy" or "Sleep" time when they should work. You can assign "Work" time for them so they will ignore some conditions and work despite them.
 * Check if work place is dangerously cold.
 
 ## My colonists can't do jobs, which prisoners can do.
@@ -29,3 +29,9 @@ Why?
 It's not always that simple to just "allow" prisoners to work. Sometimes code isn't prepared to be done by non-colonists. In this case building are "hostile" to builders and thats why you can't build with prisoners.
 Will that be enabled in future?
 Yes as quick as the bug will be fixed.
+
+## Prisoners do not want to put on clothes
+To solve that you need to put pants/t-shirt (other clothes they do not put on) in their cells, and disable labor for them. You can enable labor afterwards. You can also cut off path to work, for example you can lock them inside prison room.
+They will not put on other clothes than pants/t-shirt, because thats how it works in RimWorld.
+Why it's working in that way?
+Prisoners are doing jobs (hauling, eating, sleeping, and putting on clothes) in specific order. Labor is placed in high order, so as long as they can work, they won't think about putting on clothes. This is because it must be in that specific place in thinking order (it is possible to place in another place, but it is time consuming and I wasn't aware back then).
