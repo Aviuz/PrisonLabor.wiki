@@ -35,3 +35,13 @@ To solve that you need to leave pants/t-shirt (other clothes they do not put on)
 They will not put on other clothes than pants/t-shirt, because thats how it works in RimWorld.
 Why it's working in that way?
 Prisoners are doing jobs (hauling, eating, sleeping, and putting on clothes) in specific order. Labor is placed in high order, so as long as they can work, they won't think about putting on clothes. This is because it must be in that specific place in thinking order (it is possible to place it in another place, but it is time consuming and I wasn't aware of that back then).
+
+## Visitors/Survivors/Others have prisoner chains buff
+This is vanilla mechanics, which you didn't noticed because of invisible nature of this feature.
+
+"Prisoners chains" buff (Prison Labor version of this effect) is a modified "chains" effect (original effect), which alter movement penalty and adds 
+manipulation penalty.
+
+Condition on which effect/buff is applied is same as vanilla, because it uses original method (or function, depending on naming convention). Main problem with original chain effect is that, when it is applied to non-prisoners, it's not visible, but **still it applies penalty**. You can check this, and you'll notice that pawns are in fact moving very slowly, even if there is no "in chains" label.
+
+Maybe in future "Prisoners chains" effect will be hidden from your eyes, but it would still apply, because for some reason it is in unmodified game.
