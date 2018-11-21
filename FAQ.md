@@ -1,7 +1,7 @@
 ## My prisoners are not working at all.
 There could be several reasons behind that.
 * You should ensure that prisoner is motivated enough.
-* Prisoner need to be healthy, have no operations in queue and fed (hunger above critical). You can override some of these mechanics by putting "Work" time for prisoners.
+* Prisoner need to be **healthy**, **have no operations in queue** and **fed** (hunger above critical). You can override some of these mechanics by putting "Work" time for prisoners.
 * To motivate prisoners you can simply put drafted colonists nearby prisoners. Remember that high number of prisoners can slow down motivation process or even stop it. You can speed up motivation process by putting more colonists in area.
 * Check if prisoner interaction menu is set to "Force to work", or "Chat and recruit".
 * Check if prisoner can get to work station, if there is any closed door (or locked with Locks mod) between prisoner and workplace.
